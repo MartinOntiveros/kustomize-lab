@@ -1,0 +1,7 @@
+resources:
+  - ../../base
+namespace: dev
+namePrefix: dev-
+replicas:
+  - name: web3
+    count: 1

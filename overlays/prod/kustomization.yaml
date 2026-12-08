@@ -1,0 +1,10 @@
+resources:
+  - ../../base
+namespace: prod
+namePrefix: prod-
+replicas:
+  - name: web3
+    count: 3
+images:
+  - name: nginx
+    newTag: 1.28-alpine
