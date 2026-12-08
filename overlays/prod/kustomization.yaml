@@ -4,7 +4,7 @@ namespace: prod
 namePrefix: prod-
 replicas:
   - name: web3
-    count: 3
+    count: 4
 images:
   - name: nginx
     newTag: 1.28-alpine
