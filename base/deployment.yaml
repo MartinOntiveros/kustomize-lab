@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: web3
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: web3
